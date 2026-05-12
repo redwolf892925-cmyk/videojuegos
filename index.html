@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Video juegos</title>
+	 <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- ===================================================== -->
+    <!-- ENCABEZADO PRINCIPAL                                  -->
+    <!-- Contiene el nombre del sitio y el menú de navegación. -->
+    <!-- ===================================================== -->
+    <header>
+        <div class="logo">
+            <h1>🎮 GameStore</h1>
+            <p>Tu tienda favorita de videojuegos</p>
+        </div>
+
+        <!-- Menú para navegar entre las diferentes secciones -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#videojuegos">Videojuegos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN INICIO                                        -->
+    <!-- Presentación principal del sitio web.                 -->
+    <!-- ===================================================== -->
+    <section id="inicio" class="hero">
+        <h2>Bienvenido a GameStore</h2>
+        <p>
+            Descubre los mejores videojuegos para PC, PlayStation,
+            Xbox y Nintendo.
+        </p>
+        <a href="#videojuegos" class="btn">Ver Catálogo</a>
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN VIDEOJUEGOS                                   -->
+    <!-- Muestra el catálogo de videojuegos.                   -->
+    <!-- ===================================================== -->
+    <section id="videojuegos">
+        <h2>Nuestro Catálogo</h2>
+
+        <!--
+            Contenedor que agrupa todas las tarjetas de videojuegos.
+        -->
+        <div class="catalogo">
+
+            <!-- ============================================== -->
+            <!-- TARJETA 1                                      -->
+            <!-- ============================================== -->
+            <div class="juego">
+                <img src="gta.jpg"
+                     alt="Grand Theft Auto V">
+                <h3>Grand Theft Auto V</h3>
+                <p>
+                    Vive una aventura de mundo abierto llena de acción
+                    y libertad.
+                </p>
+                <span class="precio">$29.99</span>
+                <button>Comprar</button>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- TARJETA 2                                      -->
+            <!-- ============================================== -->
+            <div class="juego">
+                <img src="fifa.jpg"
+                     alt="FIFA 25">
+                <h3>FIFA 25</h3>
+                <p>
+                    El simulador de fútbol más realista y emocionante.
+                </p>
+                <span class="precio">$59.99</span>
+                <button>Comprar</button>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- TARJETA 3                                      -->
+            <!-- ============================================== -->
+            <div class="juego">
+                <img src="call.jpg"
+                     alt="Call of Duty">
+                <h3>Call of Duty</h3>
+                <p>
+                    Intensos combates multijugador y modo historia.
+                </p>
+                <span class="precio">$49.99</span>
+                <button>Comprar</button>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- TARJETA 4                                      -->
+            <!-- ============================================== -->
+            <div class="juego">
+                <img src="mine.jpg"
+                     alt="Minecraft">
+                <h3>Minecraft</h3>
+                <p>
+                    Construye, explora y sobrevive en un mundo infinito.
+                </p>
+                <span class="precio">$19.99</span>
+                <button>Comprar</button>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- TARJETA 5                                      -->
+            <!-- ============================================== -->
+            <div class="juego">
+                <img src="wicher.jpg"
+                     alt="The Witcher 3">
+                <h3>The Witcher 3</h3>
+                <p>
+                    Una épica aventura RPG con una historia increíble.
+                </p>
+                <span class="precio">$39.99</span>
+                <button>Comprar</button>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- TARJETA 6                                      -->
+            <!-- ============================================== -->
+            <div class="juego">
+                <img src="free.webp"
+                     alt="Free Fire">
+                <h3>Free Fire</h3>
+                <p>
+                    Battle Royale lleno de acción y estrategia.
+                </p>
+                <span class="precio">Gratis</span>
+                <button>Jugar</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN CONTACTO                                      -->
+    <!-- Formulario para que los usuarios envíen mensajes.     -->
+    <!-- ===================================================== -->
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <p>
+            Si tienes preguntas o deseas más información, completa
+            el siguiente formulario.
+        </p>
+
+        <!-- Formulario de contacto -->
+        <form>
+
+            <!-- Campo para escribir el nombre -->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <!-- Campo para escribir el correo -->
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <!-- Campo para escribir el asunto -->
+            <label for="asunto">Asunto:</label>
+            <input type="text" id="asunto" name="asunto">
+
+            <!-- Área de texto para el mensaje -->
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje"
+                      name="mensaje"
+                      rows="6"
+                      required></textarea>
+
+            <!-- Botón para enviar el formulario -->
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- PIE DE PÁGINA                                         -->
+    <!-- Información final del sitio.                          -->
+    <!-- ===================================================== -->
+    <footer>
+        <p>&copy; 2026 GameStore - Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

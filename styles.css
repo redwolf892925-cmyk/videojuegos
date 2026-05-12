@@ -1,0 +1,319 @@
+/* =======================================================
+   ESTILOS GENERALES
+   Aplican a toda la página.
+======================================================= */
+
+/* Elimina márgenes y espacios predeterminados del navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos básicos del cuerpo del documento */
+body {
+    font-family: Arial, sans-serif; /* Tipo de letra */
+    background-color: #0d0d0d;      /* Fondo oscuro */
+    color: #ffffff;                 /* Texto blanco */
+    line-height: 1.6;               /* Espaciado entre líneas */
+}
+
+
+/* =======================================================
+   ENCABEZADO (HEADER)
+   Contiene el logo y el menú de navegación.
+======================================================= */
+
+header {
+    background: #111827; /* Color de fondo */
+    padding: 20px 50px;  /* Espaciado interno */
+    display: flex;       /* Coloca logo y menú en una misma línea */
+    justify-content: space-between; /* Separa logo y menú */
+    align-items: center; /* Centra verticalmente */
+    position: sticky;    /* El menú queda fijo al hacer scroll */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilos del título principal */
+.logo h1 {
+    color: #00ffcc;
+    font-size: 2rem;
+}
+
+/* Texto debajo del logo */
+.logo p {
+    font-size: 0.9rem;
+    color: #9ca3af;
+}
+
+/* Lista del menú */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+/* Enlaces del menú */
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+nav ul li a:hover {
+    color: #00ffcc;
+}
+
+
+/* =======================================================
+   SECCIÓN INICIO (HERO)
+   Presentación principal del sitio.
+======================================================= */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #1f2937, #111827);
+}
+
+/* Título principal */
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #00ffcc;
+}
+
+/* Texto descriptivo */
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #d1d5db;
+}
+
+/* Botón principal */
+.btn {
+    display: inline-block;
+    background: #00ffcc;
+    color: #000000;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+.btn:hover {
+    background: #00ccaa;
+    transform: scale(1.05);
+}
+
+
+/* =======================================================
+   SECCIÓN GENERAL
+   Estilos para todas las secciones.
+======================================================= */
+
+section {
+    padding: 80px 50px;
+}
+
+/* Títulos de sección */
+section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #00ffcc;
+}
+
+
+/* =======================================================
+   CATÁLOGO DE VIDEOJUEGOS
+======================================================= */
+
+/* Contenedor de tarjetas */
+.catalogo {
+    display: grid;
+     grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Tarjeta individual */
+.juego {
+    background: #1f2937;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Efecto al pasar el mouse */
+.juego:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 255, 204, 0.2);
+}
+
+/* Imagen del videojuego */
+.juego img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Nombre del juego */
+.juego h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+/* Descripción */
+.juego p {
+    color: #d1d5db;
+    margin-bottom: 15px;
+}
+
+/* Precio */
+.precio {
+    display: block;
+    font-size: 1.3rem;
+    color: #00ffcc;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Botón de compra */
+.juego button {
+    background: #00ffcc;
+    color: #000000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover del botón */
+.juego button:hover {
+    background: #00ccaa;
+    transform: scale(1.05);
+}
+
+
+/* =======================================================
+   SECCIÓN CONTACTO
+======================================================= */
+
+#contacto p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #d1d5db;
+}
+
+/* Formulario */
+form {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #1f2937;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Etiquetas */
+form label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Inputs y textarea */
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    background: #111827;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+/* Quita el borde azul al seleccionar */
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #00ffcc;
+}
+
+/* Botón del formulario */
+form button {
+    margin-top: 20px;
+    width: 100%;
+    background: #00ffcc;
+    color: #000000;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover del botón */
+form button:hover {
+    background: #00ccaa;
+}
+
+
+/* =======================================================
+   PIE DE PÁGINA
+======================================================= */
+
+footer {
+    background: #111827;
+    text-align: center;
+    padding: 25px;
+    color: #9ca3af;
+    margin-top: 50px;
+}
+
+
+/* =======================================================
+   DISEÑO RESPONSIVO
+   Ajustes para celulares y pantallas pequeñas.
+======================================================= */
+
+@media (max-width: 768px) {
+
+    /* Header en columna */
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    /* Menú en columna */
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Reduce tamaño del título principal */
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    /* Reduce padding en secciones */
+    section {
+        padding: 60px 20px;
+    }
+}
